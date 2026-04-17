@@ -21,6 +21,6 @@
       <Label layoutX="214.0" layoutY="345.0" text="Lengyel István, IN, 2026-04-17" />
       <TextField fx:id="radiusField" layoutX="168.0" layoutY="110.0" />
       <TextField fx:id="distanceFiled" layoutX="168.0" layoutY="172.0" />
-      <TextField layoutX="168.0" layoutY="282.0" />
+      <TextField fx:id="volumeField" layoutX="168.0" layoutY="282.0" />
    </children>
 </Pane>
